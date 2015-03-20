@@ -3,9 +3,9 @@ Bienvenidos al wiki de CFDiVigencia (entre otros futuros proyectos)!
 Ok. este sería mi primer intento de hacer un proyecto en Git, no hay de otra que usarlo para entenderlo.
 
 Este documento es con la intención de platicar sobre lo que me interesa.
-(no pondré acentos por todas partes... no pido disculpas por ello) -- esto es un borrador.
+(no pondré acentos por todas partes) -- esto es un borrador.
 
-Tengo varios proyectos en mente y tengo quiero utilizar Python para todos ellos.
+Tengo varios proyectos en mente y quiero utilizar Python para todos ellos.
 
 Gracias a proyectos como admin-cfdi me doy cuenta que python es factible de usarse de manera "sencilla" tanto en Linux como Güindos, no tengo Mac a mi alcance pero he visto videos de proyectos muy interesantes corriendo en Macs... esto habla muy bien de Python.
 
